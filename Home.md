@@ -1,8 +1,11 @@
 # SQL Tutorial List:
 | Title    | Remark  |
 | -------------| -----|
+| [Connecting to a Remote PostgreSQL](https://github.com/potatoscript/sql/wiki/Connect-to-Remote-Database) |  |
 | [Database](https://github.com/potatoscript/sql/wiki/Database) |  |
 | [Split part](https://github.com/potatoscript/sql/wiki/Split) |  |
 | [String](https://github.com/potatoscript/sql/wiki/String) |  |
+| [TRUNCATE](https://github.com/potatoscript/sql/wiki/TRUNCATE) | Reset auto increment counter and delete all the data tables |
 | [UPDATE](https://github.com/potatoscript/sql/wiki/UPDATE) |  |
-| [Connecting to a Remote PostgreSQL](https://github.com/potatoscript/sql/wiki/Connect-to-Remote-Database) |  |
+
+
