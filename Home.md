@@ -1,6 +1,7 @@
 # SQL Tutorial List:
 | Title    | Remark  |
 | -------------| -----|
+| ALTER SEQUENCE | `ALTER SEQUENCE <table name>_<column name>_seq RESTART WITH <reset id>;`  |
 | [Connecting to a Remote PostgreSQL](https://github.com/potatoscript/sql/wiki/Connect-to-Remote-Database) |  |
 | [Database](https://github.com/potatoscript/sql/wiki/Database) |  |
 | [Split part](https://github.com/potatoscript/sql/wiki/Split) |  |
