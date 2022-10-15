@@ -8,6 +8,6 @@
 | [String](https://github.com/potatoscript/sql/wiki/String) |  |
 | [TRUNCATE](https://github.com/potatoscript/sql/wiki/TRUNCATE) | Reset auto increment counter and delete all the data tables |
 | [UPDATE](https://github.com/potatoscript/sql/wiki/UPDATE) |  |
-| [SqlBuilder WHERE IN](https://github.com/potatoscript/sql/wiki/WHERE-IN) |  |
+| [SqlBuilder WHERE IN](https://github.com/potatoscript/sql/wiki/WHERE-IN) |builder.WHERE("location_id IN(SELECT location_id FROM TABLE)")  |
 
 
